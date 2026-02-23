@@ -1,0 +1,61 @@
+/* Inline styles for layout (move to ./style.css if preferred) */
+.background-image {
+    background-image: url('./images/download2.jpeg');
+    /* Replace with actual image path */
+    background-size: cover;
+    background-position: center;
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2rem;
+    flex-wrap: wrap;
+}
+
+.detail {
+    flex: 1;
+    max-width: 60%;
+}
+
+.login-card {
+    flex: 0 0 300px;
+    background-color: transparent;
+}
+
+.our-teachers {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+    margin: 2rem 0;
+}
+
+.teacher-card {
+    flex: 0 0 18rem;
+}
+
+@media (max-width: 768px) {
+    .background-image {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .detail {
+        max-width: 100%;
+    }
+}
+.teacher1{
+    margin: 10px;
+}
+.firstteacher-image{
+    height: 400px;
+}
+.teachers{
+    margin: 7px;
+}
+.card mb-3{
+    height: 10px;
+}
+#footer{
+    background-color: rgba(0, 0, 0, 0.911);
+}

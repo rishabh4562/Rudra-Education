@@ -1,0 +1,11 @@
+*{
+    margin: 0px;
+}
+main img{
+    height: 100%;
+    width: 600px;
+}
+.Signup-button{
+    background-color: transparent;
+    border: none;
+}

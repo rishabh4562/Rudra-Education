@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login/Signup Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        /* Custom styles for better UX */
+        .form-container { max-width: 400px; width: 100%; }
+        .side-image { background-color: #f8f9fa; } /* Fallback if image fails */
+        .btn-link { border: none; background: none; color: #007bff; text-decoration: underline; }
+        .btn-link:hover { color: #0056b3; }
+    </style>
+</head>
+<body>
+    <main id="main" class="d-flex vh-100">
+        <div class="side-image w-50">
+            <img class="image img-fluid h-100 w-100 object-fit-cover" src="./images/download3.jpg" alt="Login Image">
+        </div>
+        
+        <div id="form" class="w-50 d-flex align-items-center justify-content-center">
+            <!-- Login Form -->
+            <form id="loginForm" class="form form-container" action="/login" method="POST", style="display: block;">
+                <h2 class="mb-4">Login</h2>
+                <div class="mb-3">
+                    <label for="loginEmail" class="form-label">Email address</label>
+                    <input type="email" class="form-control" id="loginEmail" name="email" required>
+                    <div class="form-text">We'll never share your email.</div>
+                </div>
+                <div class="mb-3">
+                    <label for="loginPassword" class="form-label">Password</label>
+                    <input type="password" class="form-control" id="loginPassword" name="password" required>
+                </div>
+                <div class="mb-3 form-check">
+                    <input type="checkbox" class="form-check-input" id="loginRemember">
+                    <label class="form-check-label" for="loginRemember">Remember me</label>
+                </div>
+                <button type="submit" class="btn btn-primary w-100 mb-3">Login</button>
+                <div>
+                    Don't have an account? 
+                    <button type="button" class="btn-link" onclick="showSignup()">Signup</button>
+                </div>
+            </form>
+            
+            <!-- Signup Form (Hidden by Default) -->
+            <form id="signupForm" class="form form-container" action="/signup" method="POST" style="display: none;">
+                <h2 class="mb-4">Signup</h2>
+                <div class="mb-3">
+                    <label for="signupName" class="form-label">Full Name</label>
+                    <input type="text" class="form-control" id="signupName" name="name" required>
+                </div>
+                <div class="mb-3">
+                    <label for="signupEmail" class="form-label">Email address</label>
+                    <input type="email" class="form-control" id="signupEmail" name="email" required>
+                    <div class="form-text">We'll never share your email.</div>
+                </div>
+                <div class="mb-3">
+                    <label for="signupPassword" class="form-label">Password</label>
+                    <input type="password" class="form-control" id="signupPassword" name="password" required>
+                </div>
+                <div class="mb-3">
+                    <label for="signupConfirmPassword" class="form-label">Confirm Password</label>
+                    <input type="password" class="form-control" id="signupConfirmPassword" name="confirmPassword" required>
+                </div>
+                <div class="mb-3 form-check">
+                    <input type="checkbox" class="form-check-input" id="signupRemember">
+                    <label class="form-check-label" for="signupRemember">Remember me</label>
+                </div>
+                <button type="submit" class="btn btn-primary w-100 mb-3">Signup</button>
+                <div>
+                    Already have an account? 
+                    <button type="button" class="btn-link" onclick="showLogin()">Back to Login</button>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <script src="./login-signin.js">
+        
+    </script>
+</body>
+</html>

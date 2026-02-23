@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description"
+            content="Explore courses at Rudra Education: From 7th-12th grade subjects to CUET, NEET UG, and JEE Mains preparation. Enroll now for expert guidance.">
+        <meta name="keywords"
+            content="Rudra Education courses, 7th-12th grade, CUET, NEET UG, JEE Mains, online classes, exam preparation">
+        <meta name="author" content="Rudra Education">
+        <title>Courses - Rudra Education</title>
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+            rel="stylesheet">
+        <link rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+        <!-- For icons -->
+        <style>
+        /* Custom CSS for premium look */
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f8f9fa; }
+        .hero { background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); color: white; padding: 4rem 0; text-align: center; }
+        .hero h1 { font-size: 3rem; font-weight: bold; }
+        .filters { background: white; padding: 2rem 0; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        .course-card { background: white; border-radius: 10px; box-shadow: 0 4px 20px rgba(0,0,0,0.1); transition: transform 0.3s, box-shadow 0.3s; margin-bottom: 2rem; }
+        .course-card:hover { transform: translateY(-5px); box-shadow: 0 8px 30px rgba(0,0,0,0.2); }
+        .course-card img { height: 200px; object-fit: cover; border-top-left-radius: 10px; border-top-right-radius: 10px; }
+        .btn-enroll { background: #ff6b6b; border: none; color: white; padding: 0.5rem 1rem; border-radius: 20px; transition: background 0.3s; }
+        .btn-enroll:hover { background: #ff5252; }
+        .fade-in { opacity: 0; transform: translateY(20px); transition: all 0.6s ease; }
+        .fade-in.visible { opacity: 1; transform: translateY(0); }
+        footer { background: #343a40; color: white; padding: 2rem 0; text-align: center; }
+    </style>
+    </head>
+    <body>
+        <!-- Navigation (Consistent with Homepage) -->
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container">
+                <a class="navbar-brand" href="index.html"><i
+                        class="fas fa-graduation-cap"></i> Rudra Education</a>
+                <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link"
+                                href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link active"
+                                href="courses.html">Courses</a></li>
+                        <li class="nav-item"><a class="nav-link"
+                                href="#contact">Contact</a></li>
+                        <li class="nav-item"><a class="nav-link"
+                                href="login-signinpage.html">Login</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container fade-in">
+                <h1>Explore Our Courses</h1>
+                <p>From foundational subjects for 7th-12th graders to intensive
+                    prep for CUET, NEET UG, and JEE Mains. Choose your path to
+                    success.</p>
+            </div>
+        </section>
+
+        <!-- Filters and Search -->
+        <section class="filters">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <input type="text" id="searchInput" class="form-control"
+                            placeholder="Search courses...">
+                    </div>
+                    <div class="col-md-6">
+                        <select id="categoryFilter" class="form-select">
+                            <option value>All Categories</option>
+                            <option value="school">School-Level
+                                (7th-12th)</option>
+                            <option value="competitive">Competitive
+                                Exams</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Courses Section -->
+        <section class="py-5">
+            <div class="container">
+                <div class="row" id="coursesContainer">
+                    <!-- School-Level Courses -->
+                    <div class="col-md-4 course-card fade-in"
+                        data-category="school" data-grade="7-10">
+                        <img
+                            src="./images/pexels-gabby-k-6238050.jpg"
+                            alt="Mathematics Course">
+                        <div class="card-body">
+                            <h5 class="card-title">Mathematics (7th-10th)</h5>
+                            <p class="card-text">Build strong foundations in
+                                algebra, geometry, and more with interactive
+                                lessons and weekly tests.</p>
+                            <p><strong>Duration:</strong> 1 Year |
+                                <strong>Price:</strong> ₹5,000</p>
+                            <button class="btn btn-enroll"
+                                data-bs-toggle="modal"
+                                data-bs-target="#enrollModal"
+                                data-course="Mathematics (7th-10th)">Enroll
+                                Now</button>
+                        </div>
+                    </div>
+                    <div class="col-md-4 course-card fade-in"
+                        data-category="school" data-grade="7-12">
+                        <img
+                            src="./images/pexels-pixabay-248152.jpg"
+                            alt="Science Course">
+                        <div class="card-body">
+                            <h5 class="card-title">Science (7th-10th)</h5>
+                            <p class="card-text">Comprehensive coverage of
+                                Physics, Chemistry, and Biology with experiments
+                                and concept clarity.</p>
+                            <p><strong>Duration:</strong> 1 Year |
+                                <strong>Price:</strong> ₹6,000</p>
+                            <button class="btn btn-enroll"
+                                data-bs-toggle="modal"
+                                data-bs-target="#enrollModal"
+                                data-course="Science (7th-12th)">Enroll
+                                Now</button>
+                        </div>
+                    </div>
+                    <div class="col-md-4 course-card fade-in"
+                        data-category="school" data-grade="11-12">
+                        <img
+                            src="./images/pexels-pixabay-256417.jpg"
+                            alt="English Course">
+                        <div class="card-body">
+                            <h5 class="card-title">English (11th-12th)</h5>
+                            <p class="card-text">Enhance grammar, literature,
+                                and communication skills for board exams and
+                                beyond.</p>
+                            <p><strong>Duration:</strong> 6 Months |
+                                <strong>Price:</strong> ₹4,000</p>
+                            <button class="btn btn-enroll"
+                                data-bs-toggle="modal"
+                                data-bs-target="#enrollModal"
+                                data-course="English (11th-12th)">Enroll
+                                Now</button>
+                        </div>
+                    </div>
+                    <!-- Competitive Exam Courses -->
+                    <div class="col-md-4 course-card fade-in"
+                        data-category="competitive">
+                        <img
+                            src="./images/Screenshot 2026-02-22 182210.png"
+                            alt="CUET Preparation Course">
+                        <div class="card-body">
+                            <h5 class="card-title">CUET Preparation</h5>
+                            <p class="card-text">Targeted coaching for Common
+                                University Entrance Test with mock tests and
+                                expert mentorship.</p>
+                            <p><strong>Duration:</strong> 6 Months |
+                                <strong>Price:</strong> ₹8,000</p>
+                            <button class="btn btn-enroll"
+                                data-bs-toggle="modal"
+                                data-bs-target="#enrollModal"
+                                data-course="CUET Preparation">Enroll
+                                Now</button>
+                        </div>
+                    </div>
+                    <div class="col-md-4 course-card fade-in"
+                        data-category="competitive">
+                        <img
+                            src="./images/Screenshot 2026-02-22 182341.png"
+                            alt="NEET UG Preparation Course">
+                        <div class="card-body">
+                            <h5 class="card-title">NEET UG Preparation</h5>
+                            <p class="card-text">Intensive Biology, Chemistry,
+                                and Physics prep with daily practice and
+                                performance tracking.</p>
+                            <p><strong>Duration:</strong> 1 Year |
+                                <strong>Price:</strong> ₹10,000</p>
+                            <button class="btn btn-enroll"
+                                data-bs-toggle="modal"
+                                data-bs-target="#enrollModal"
+                                data-course="NEET UG Preparation">Enroll
+                                Now</button>
+                        </div>
+                    </div>
+                    <div class="col-md-4 course-card fade-in"
+                        data-category="competitive">
+                        <img
+                            src="./images/Screenshot 2026-02-22 182608.png"
+                            alt="JEE Mains Preparation Course">
+                        <div class="card-body">
+                            <h5 class="card-title">JEE Mains Preparation</h5>
+                            <p class="card-text">Master Mathematics, Physics,
+                                and Chemistry with advanced problem-solving and
+                                test series.</p>
+                            <p><strong>Duration:</strong> 1 Year |
+                                <strong>Price:</strong> ₹12,000</p>
+                            <button class="btn btn-enroll"
+                                data-bs-toggle="modal"
+                                data-bs-target="#enrollModal"
+                                data-course="JEE Mains Preparation">Enroll
+                                Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Enrollment Modal -->
+        <div class="modal fade" id="enrollModal" tabindex="-1"
+            aria-labelledby="enrollModalLabel" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="enrollModalLabel">Enroll in
+                            Course</h5>
+                        <button type="button" class="btn-close"
+                            data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <p id="courseName">Selected Course:
+                            <strong>None</strong></p>
+                        <form id="enrollForm">
+                            <div class="mb-3">
+                                <label for="studentName" class="form-label">Full
+                                    Name</label>
+                                <input type="text" class="form-control"
+                                    id="studentName" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="studentEmail"
+                                    class="form-label">Email</label>
+                                <input type="email" class="form-control"
+                                    id="studentEmail" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="studentPhone"
+                                    class="form-label">Phone</label>
+                                <input type="tel" class="form-control"
+                                    id="studentPhone" required>
+                            </div>
+                            <button type="submit"
+                                class="btn btn-enroll w-100">Submit
+                                Enrollment</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer (Consistent with Homepage) -->
+        <footer>
+            <div class="container">
+                <p>&copy; 2026 Rudra Education. All rights reserved. | <a
+                        href="#contact" class="text-white">Contact Us</a></p>
+            </div>
+        </footer>
+
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+        <!-- ... (rest of courses.html remains unchanged) ... -->
+
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+        <script>
+    // JavaScript for interactivity
+    document.addEventListener('DOMContentLoaded', function() {
+        // Fade-in animations on scroll
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        });
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+        // Search and Filter Functionality (unchanged)
+        const searchInput = document.getElementById('searchInput');
+        const categoryFilter = document.getElementById('categoryFilter');
+        const courses = document.querySelectorAll('.course-card');
+
+        function filterCourses() {
+            const searchTerm = searchInput.value.toLowerCase();
+            const selectedCategory = categoryFilter.value;
+
+            courses.forEach(course => {
+                const title = course.querySelector('.card-title').textContent.toLowerCase();
+                const category = course.dataset.category;
+                const matchesSearch = title.includes(searchTerm);
+                const matchesCategory = !selectedCategory || category === selectedCategory;
+
+                course.style.display = matchesSearch && matchesCategory ? 'block' : 'none';
+            });
+        }
+
+        searchInput.addEventListener('input', filterCourses);
+        categoryFilter.addEventListener('change', filterCourses);
+
+        // Updated Enrollment Handling
+        document.addEventListener('click', function(e) {
+            if (e.target.classList.contains('btn-enroll')) {
+                e.preventDefault(); // Prevent modal from opening
+                const courseName = e.target.dataset.course;
+                
+                // Check if user is logged in
+                const isLoggedIn = localStorage.getItem('isLoggedIn') === 'true';
+                if (!isLoggedIn) {
+                    // Redirect to signin page with return URL
+                    window.location.href = `login-signinpage.html?redirect=courses.html&course=${encodeURIComponent(courseName)}`;
+                } else {
+                    // Redirect to checkout page with course details
+                    window.location.href = `checkout.html?course=${encodeURIComponent(courseName)}`;
+                }
+            }
+        });
+    });
+</script>
+    </body>
+</html>
